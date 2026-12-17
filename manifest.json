@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "release": "stem-deck-models-v1",
+  "rootUrl": "https://github.com/matthewbae/stem-deck-models/releases/download/stem-deck-models-v1",
+  "models": [
+    {
+      "key": "scnet",
+      "title": "SCNet jazz",
+      "license": "CC-BY-NC-SA-4.0",
+      "modelCard": "scnet-jazz/README.md",
+      "sources": ["drums", "bass", "other"],
+      "bytes": 42649477,
+      "files": [
+        {
+          "asset": "scnet-small-jazz-drums-bass-20s-cpu-v6.onnx",
+          "bytes": 42649477,
+          "sha256": "47d15882ab52f6353eb5d5667cfa1a211b25af032d64be9497c2dc8fd80291d4"
+        }
+      ]
+    }
+  ]
+}
